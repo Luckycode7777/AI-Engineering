@@ -33,4 +33,42 @@ else:
 
 print(result)
 
-    
+# --------------------------------------------------------- ELIF
+#   https://stepik.org/lesson/295935/step/1?unit=277639
+
+day = int(input("Введите день недели (1-7): "))
+
+if day == 1:
+    print("Понедельник")
+elif day == 2:
+    print("Вторник")
+elif day == 3:
+    print("Среда")
+elif day == 4:
+    print("Четверг")
+elif day == 5:
+    print("Пятница")
+elif day == 6:
+    print("Суббота")
+elif day == 7:
+    print("Воскресенье")
+else:
+    print("Такого дня недели не существует")
+
+#---------------------------------------------------------
+
+x = int(input("Введите число: ")) # x>1000
+
+if x < 0 and x >= 1000:
+    print("Число отрицательное и больше 1000")
+elif x < 10:
+    if x % 2 == 0:
+        print('1 digit chetnoe')
+    else:
+        print('1 digit ne chetnoe')
+elif x < 100:
+    print('2 digits')
+elif x < 1000:
+    print('3 digits')
+else:
+    print('4 digits or more')
