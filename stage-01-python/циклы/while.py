@@ -47,3 +47,23 @@ while 3 in a:
                             print(a)
                             if len(a) >= 1:
                                 a.remove(1)
+
+#---------------------------------- https://stepik.org/lesson/296955/step/4?unit=278683
+#----------- Нахождение всех делителей числа ------------------------------------------
+n = int(input())
+
+i = 1
+while i<=n:
+    if n % i == 0:
+        print(i, end=' ')
+    i +=1
+
+#--------------------------------------
+n = int(input())
+
+i = 1
+while i <= n // 2:
+    if n % i == 0:
+        print(i, end=' ')
+    i += 1
+print(n)
